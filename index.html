@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,368 +10,364 @@
 *{box-sizing:border-box}
 
 body{
-    margin:0;
-    font-family:Arial,Helvetica,sans-serif;
-    background:#faf7fb;
-    color:#242024;
-}
-
-header{
-    background:white;
-    position:sticky;
-    top:0;
-    z-index:20;
-    box-shadow:0 2px 12px #00000012;
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#faf8fc;
+color:#252027;
 }
 
 .top{
-    background:#111;
-    color:white;
-    text-align:center;
-    padding:9px;
-    font-size:13px;
+background:#111;
+color:white;
+text-align:center;
+padding:9px;
+font-size:13px;
+}
+
+header{
+background:white;
+position:sticky;
+top:0;
+z-index:20;
+box-shadow:0 2px 12px rgba(0,0,0,.08);
 }
 
 .nav{
-    max-width:1200px;
-    margin:auto;
-    padding:18px 25px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:20px;
+max-width:1200px;
+margin:auto;
+padding:17px 25px;
+display:flex;
+align-items:center;
+gap:20px;
 }
 
 .logo{
-    font-size:25px;
-    font-weight:900;
-    letter-spacing:1px;
+font-size:25px;
+font-weight:900;
+white-space:nowrap;
 }
 
 .logo span{
-    color:#8d5cff;
+color:#8b5cf6;
 }
 
 .search{
-    flex:1;
-    max-width:480px;
-    position:relative;
+flex:1;
 }
 
 .search input{
-    width:100%;
-    padding:13px 18px;
-    border:1px solid #ddd;
-    border-radius:30px;
-    outline:none;
+width:100%;
+padding:13px 20px;
+border:1px solid #ddd;
+border-radius:30px;
+outline:none;
+font-size:15px;
 }
 
-.icons{
-    display:flex;
-    gap:10px;
-}
-
-.icon{
-    border:0;
-    background:#f4eff7;
-    width:43px;
-    height:43px;
-    border-radius:50%;
-    cursor:pointer;
-    font-size:19px;
+.cart-button{
+border:0;
+background:#f1ebf8;
+width:45px;
+height:45px;
+border-radius:50%;
+font-size:20px;
+cursor:pointer;
 }
 
 .hero{
-    max-width:1200px;
-    margin:25px auto;
-    padding:70px 45px;
-    border-radius:25px;
-    background:linear-gradient(120deg,#eadcff,#fff1f7);
+max-width:1200px;
+margin:25px auto;
+padding:75px 45px;
+border-radius:25px;
+background:linear-gradient(120deg,#e7dcff,#fff0f7);
 }
 
 .hero h1{
-    font-size:52px;
-    max-width:600px;
-    margin:0 0 15px;
+font-size:52px;
+margin:0 0 15px;
 }
 
 .hero p{
-    font-size:18px;
-    max-width:520px;
-    color:#666;
+font-size:18px;
+color:#666;
+max-width:550px;
+line-height:1.6;
 }
 
 .btn{
-    border:0;
-    background:#111;
-    color:white;
-    padding:14px 24px;
-    border-radius:30px;
-    cursor:pointer;
-    font-weight:bold;
+border:0;
+background:#111;
+color:white;
+padding:14px 25px;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
 }
 
 .container{
-    max-width:1200px;
-    margin:45px auto;
-    padding:0 25px;
+max-width:1200px;
+margin:45px auto;
+padding:0 25px;
 }
 
 .categories{
-    display:flex;
-    gap:10px;
-    overflow-x:auto;
-    padding-bottom:10px;
+display:flex;
+gap:10px;
+overflow-x:auto;
+padding:10px 0 20px;
 }
 
 .category{
-    white-space:nowrap;
-    border:1px solid #ddd;
-    background:white;
-    padding:11px 18px;
-    border-radius:25px;
-    cursor:pointer;
+border:1px solid #ddd;
+background:white;
+padding:11px 20px;
+border-radius:25px;
+white-space:nowrap;
+cursor:pointer;
 }
 
 .category.active,
 .category:hover{
-    background:#111;
-    color:white;
+background:#111;
+color:white;
 }
 
 .products{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:22px;
-    margin-top:25px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:22px;
 }
 
 .card{
-    background:white;
-    border-radius:18px;
-    overflow:hidden;
-    box-shadow:0 4px 18px #0000000c;
-    transition:.2s;
-    position:relative;
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 4px 18px rgba(0,0,0,.07);
+transition:.2s;
+position:relative;
 }
 
 .card:hover{
-    transform:translateY(-4px);
+transform:translateY(-4px);
 }
 
 .card img{
-    width:100%;
-    height:260px;
-    object-fit:cover;
+width:100%;
+height:250px;
+object-fit:cover;
 }
 
 .card-content{
-    padding:16px;
-}
-
-.card h3{
-    margin:5px 0;
-    font-size:17px;
+padding:16px;
 }
 
 .brand{
-    color:#888;
-    font-size:13px;
+font-size:12px;
+color:#888;
+text-transform:uppercase;
+letter-spacing:.5px;
+}
+
+.card h3{
+font-size:17px;
+margin:7px 0;
 }
 
 .price{
-    font-weight:bold;
-    font-size:19px;
-    margin:10px 0;
+font-weight:bold;
+font-size:19px;
+margin:12px 0;
 }
 
 .add{
-    width:100%;
-    border:0;
-    background:#8d5cff;
-    color:white;
-    padding:12px;
-    border-radius:10px;
-    cursor:pointer;
-    font-weight:bold;
+width:100%;
+border:0;
+background:#8b5cf6;
+color:white;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
 }
 
 .favorite{
-    position:absolute;
-    right:12px;
-    top:12px;
-    width:38px;
-    height:38px;
-    border:0;
-    border-radius:50%;
-    background:white;
-    cursor:pointer;
-    font-size:18px;
+position:absolute;
+right:12px;
+top:12px;
+border:0;
+background:white;
+width:38px;
+height:38px;
+border-radius:50%;
+font-size:19px;
+cursor:pointer;
+box-shadow:0 2px 8px rgba(0,0,0,.12);
 }
 
 .drawer{
-    position:fixed;
-    right:-430px;
-    top:0;
-    width:400px;
-    max-width:95%;
-    height:100%;
-    background:white;
-    z-index:50;
-    box-shadow:-5px 0 25px #0003;
-    transition:.3s;
-    padding:25px;
-    overflow-y:auto;
+position:fixed;
+right:-430px;
+top:0;
+width:400px;
+max-width:94%;
+height:100%;
+background:white;
+z-index:50;
+box-shadow:-5px 0 25px rgba(0,0,0,.2);
+transition:.3s;
+padding:25px;
+overflow-y:auto;
 }
 
 .drawer.open{
-    right:0;
+right:0;
 }
 
 .drawer-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
 
 .close{
-    border:0;
-    background:#eee;
-    border-radius:50%;
-    width:35px;
-    height:35px;
-    cursor:pointer;
+border:0;
+background:#eee;
+width:36px;
+height:36px;
+border-radius:50%;
+cursor:pointer;
+font-size:20px;
 }
 
 .cart-item{
-    display:flex;
-    gap:12px;
-    padding:15px 0;
-    border-bottom:1px solid #eee;
+display:flex;
+gap:12px;
+padding:15px 0;
+border-bottom:1px solid #eee;
 }
 
 .cart-item img{
-    width:70px;
-    height:70px;
-    object-fit:cover;
-    border-radius:10px;
+width:70px;
+height:70px;
+object-fit:cover;
+border-radius:10px;
 }
 
 .qty{
-    display:flex;
-    gap:8px;
-    align-items:center;
-    margin-top:7px;
+display:flex;
+gap:8px;
+align-items:center;
+margin-top:8px;
 }
 
 .qty button{
-    border:1px solid #ddd;
-    background:white;
-    width:25px;
-    height:25px;
-    border-radius:5px;
-    cursor:pointer;
+border:1px solid #ddd;
+background:white;
+width:26px;
+height:26px;
+border-radius:5px;
+cursor:pointer;
 }
 
 .total{
-    font-size:21px;
-    font-weight:bold;
-    margin:25px 0;
+font-size:21px;
+font-weight:bold;
+margin:25px 0;
 }
 
 .empty{
-    text-align:center;
-    color:#777;
-    padding:50px 0;
+text-align:center;
+color:#777;
+padding:50px 10px;
 }
 
 .modal{
-    position:fixed;
-    inset:0;
-    background:#0008;
-    z-index:100;
-    display:none;
-    align-items:center;
-    justify-content:center;
-    padding:20px;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.65);
+z-index:100;
+display:none;
+align-items:center;
+justify-content:center;
+padding:20px;
 }
 
 .modal.show{
-    display:flex;
+display:flex;
 }
 
 .modal-box{
-    background:white;
-    width:500px;
-    max-width:100%;
-    border-radius:20px;
-    padding:30px;
+background:white;
+width:500px;
+max-width:100%;
+border-radius:20px;
+padding:30px;
 }
 
 .modal-box input{
-    width:100%;
-    padding:13px;
-    margin:7px 0;
-    border:1px solid #ddd;
-    border-radius:10px;
+width:100%;
+padding:13px;
+margin:7px 0;
+border:1px solid #ddd;
+border-radius:10px;
 }
 
 footer{
-    background:#111;
-    color:white;
-    margin-top:70px;
-    padding:50px 25px;
-    text-align:center;
+background:#111;
+color:white;
+text-align:center;
+padding:50px 20px;
+margin-top:70px;
 }
 
-@media(max-width:900px){
-    .products{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .hero h1{
-        font-size:40px;
-    }
+@media(max-width:950px){
+.products{
+grid-template-columns:repeat(3,1fr);
+}
 }
 
-@media(max-width:600px){
-    .nav{
-        flex-wrap:wrap;
-    }
+@media(max-width:700px){
+.nav{
+flex-wrap:wrap;
+}
 
-    .search{
-        order:3;
-        flex-basis:100%;
-    }
+.search{
+order:3;
+flex-basis:100%;
+}
 
-    .products{
-        grid-template-columns:1fr 1fr;
-        gap:12px;
-    }
+.products{
+grid-template-columns:repeat(2,1fr);
+gap:13px;
+}
 
-    .card img{
-        height:190px;
-    }
+.card img{
+height:190px;
+}
 
-    .hero{
-        margin:15px;
-        padding:45px 25px;
-    }
+.hero{
+margin:15px;
+padding:45px 25px;
+}
 
-    .hero h1{
-        font-size:34px;
-    }
+.hero h1{
+font-size:36px;
+}
+
+.container{
+padding:0 15px;
+}
 }
 </style>
 </head>
 
 <body>
 
-<header>
-
 <div class="top">
 ✨ ENVÍO GRATIS EN COMPRAS MAYORES A $699 MXN ✨
 </div>
+
+<header>
 
 <div class="nav">
 
@@ -383,22 +379,21 @@ Sweet <span>Glam</span> MX
 <input id="search" placeholder="Buscar maquillaje...">
 </div>
 
-<div class="icons">
-<button class="icon" onclick="openCart()">🛍️</button>
-</div>
+<button class="cart-button" onclick="openCart()">
+🛍️
+</button>
 
 </div>
 
 </header>
-
 
 <section class="hero">
 
 <h1>Tu belleza.<br>Tu estilo. 💜</h1>
 
 <p>
-Descubre maquillaje que te haga sentir increíble.
-Encuentra tus favoritos en Sweet Glam MX.
+Descubre maquillaje y skincare para crear looks increíbles.
+Encuentra tus nuevos favoritos en Sweet Glam MX.
 </p>
 
 <button class="btn" onclick="scrollProducts()">
@@ -407,32 +402,41 @@ Comprar ahora
 
 </section>
 
-
 <div class="container">
 
 <h2>Categorías</h2>
 
 <div class="categories">
 
-<button class="category active" onclick="filterCategory('Todos',this)">Todos</button>
+<button class="category active" onclick="filterCategory('Todos',this)">
+Todos
+</button>
 
-<button class="category" onclick="filterCategory('Rostro',this)">Rostro</button>
+<button class="category" onclick="filterCategory('Rostro',this)">
+Rostro
+</button>
 
-<button class="category" onclick="filterCategory('Labios',this)">Labios</button>
+<button class="category" onclick="filterCategory('Labios',this)">
+Labios
+</button>
 
-<button class="category" onclick="filterCategory('Ojos',this)">Ojos</button>
+<button class="category" onclick="filterCategory('Ojos',this)">
+Ojos
+</button>
 
-<button class="category" onclick="filterCategory('Skincare',this)">Skincare</button>
+<button class="category" onclick="filterCategory('Skincare',this)">
+Skincare
+</button>
 
 </div>
 
-
-<h2 id="productsTitle">Productos destacados ✨</h2>
+<h2 id="productsTitle">
+Todos nuestros productos ✨
+</h2>
 
 <div class="products" id="products"></div>
 
 </div>
-
 
 <footer>
 
@@ -478,7 +482,7 @@ Continuar al pedido
 
 <h2>Finalizar pedido 💜</h2>
 
-<p>Datos de entrega</p>
+<p>Completa tus datos para realizar tu pedido.</p>
 
 <input id="name" placeholder="Nombre completo">
 
@@ -492,7 +496,9 @@ Continuar al pedido
 Confirmar pedido
 </button>
 
-<button class="btn" style="width:100%;margin-top:8px;background:#eee;color:#222" onclick="closeCheckout()">
+<button class="btn"
+style="width:100%;margin-top:8px;background:#eee;color:#222"
+onclick="closeCheckout()">
 Cancelar
 </button>
 
@@ -503,7 +509,9 @@ Cancelar
 
 <script>
 
-const products = [
+const products=[
+
+/* ROSTRO */
 
 {
 id:1,
@@ -511,78 +519,373 @@ name:"Base Radiant Glow",
 brand:"Sweet Glam",
 category:"Rostro",
 price:299,
-img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80"
+img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=75"
 },
 
 {
 id:2,
-name:"Gloss Crystal Shine",
+name:"Corrector Perfect Cover",
 brand:"Sweet Glam",
-category:"Labios",
-price:189,
-img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80"
+category:"Rostro",
+price:229,
+img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=75"
 },
 
 {
 id:3,
-name:"Paleta Nude Dreams",
+name:"Blush Soft Pink",
 brand:"Sweet Glam",
-category:"Ojos",
-price:349,
-img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80"
+category:"Rostro",
+price:219,
+img:"https://images.unsplash.com/photo-1591360236480-4ed861025fa1?auto=format&fit=crop&w=600&q=75"
 },
 
 {
 id:4,
-name:"Blush Soft Pink",
-brand:"Sweet Glam",
-category:"Rostro",
-price:229,
-img:"https://images.unsplash.com/photo-1591360236480-4ed861025fa1?auto=format&fit=crop&w=600&q=80"
-},
-
-{
-id:5,
-name:"Lip Tint Cherry",
-brand:"Sweet Glam",
-category:"Labios",
-price:199,
-img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=600&q=80"
-},
-
-{
-id:6,
-name:"Máscara Lash Up",
-brand:"Sweet Glam",
-category:"Ojos",
-price:219,
-img:"https://images.unsplash.com/photo-1631214520110-74b7b5b8f0c9?auto=format&fit=crop&w=600&q=80"
-},
-
-{
-id:7,
-name:"Serum Glow",
-brand:"Sweet Glam",
-category:"Skincare",
-price:279,
-img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80"
-},
-
-{
-id:8,
 name:"Highlighter Diamond",
 brand:"Sweet Glam",
 category:"Rostro",
 price:259,
-img:"https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=80"
+img:"https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:5,
+name:"Polvo Velvet Finish",
+brand:"Sweet Glam",
+category:"Rostro",
+price:249,
+img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:6,
+name:"Bronzer Sun Kissed",
+brand:"Sweet Glam",
+category:"Rostro",
+price:239,
+img:"https://images.unsplash.com/photo-1583241800698-e8ab01830a07?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:7,
+name:"Primer Blur Effect",
+brand:"Sweet Glam",
+category:"Rostro",
+price:279,
+img:"https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:8,
+name:"Contour Stick",
+brand:"Sweet Glam",
+category:"Rostro",
+price:249,
+img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:9,
+name:"Fixing Powder",
+brand:"Sweet Glam",
+category:"Rostro",
+price:229,
+img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:10,
+name:"Setting Spray Glow",
+brand:"Sweet Glam",
+category:"Rostro",
+price:239,
+img:"https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=75"
+},
+
+
+/* LABIOS */
+
+{
+id:11,
+name:"Gloss Crystal Shine",
+brand:"Sweet Glam",
+category:"Labios",
+price:189,
+img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:12,
+name:"Lip Tint Cherry",
+brand:"Sweet Glam",
+category:"Labios",
+price:199,
+img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:13,
+name:"Lip Oil Strawberry",
+brand:"Sweet Glam",
+category:"Labios",
+price:179,
+img:"https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:14,
+name:"Velvet Matte Lipstick",
+brand:"Sweet Glam",
+category:"Labios",
+price:219,
+img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:15,
+name:"Lip Liner Nude",
+brand:"Sweet Glam",
+category:"Labios",
+price:149,
+img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:16,
+name:"Plump Lip Gloss",
+brand:"Sweet Glam",
+category:"Labios",
+price:199,
+img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:17,
+name:"Liquid Lip Cream",
+brand:"Sweet Glam",
+category:"Labios",
+price:209,
+img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:18,
+name:"Lip Balm Vanilla",
+brand:"Sweet Glam",
+category:"Labios",
+price:139,
+img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:19,
+name:"Gloss Pink Aura",
+brand:"Sweet Glam",
+category:"Labios",
+price:189,
+img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:20,
+name:"Lip Duo Collection",
+brand:"Sweet Glam",
+category:"Labios",
+price:299,
+img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=75"
+},
+
+
+/* OJOS */
+
+{
+id:21,
+name:"Paleta Nude Dreams",
+brand:"Sweet Glam",
+category:"Ojos",
+price:349,
+img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:22,
+name:"Máscara Lash Up",
+brand:"Sweet Glam",
+category:"Ojos",
+price:219,
+img:"https://images.unsplash.com/photo-1631214520110-74b7b5b8f0c9?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:23,
+name:"Delineador Black Ink",
+brand:"Sweet Glam",
+category:"Ojos",
+price:159,
+img:"https://images.unsplash.com/photo-1583241800698-e8ab01830a07?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:24,
+name:"Paleta Pink Dream",
+brand:"Sweet Glam",
+category:"Ojos",
+price:369,
+img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:25,
+name:"Sombra Liquid Gold",
+brand:"Sweet Glam",
+category:"Ojos",
+price:179,
+img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:26,
+name:"Lápiz de Cejas Brown",
+brand:"Sweet Glam",
+category:"Ojos",
+price:149,
+img:"https://images.unsplash.com/photo-1583241800698-e8ab01830a07?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:27,
+name:"Gel para Cejas",
+brand:"Sweet Glam",
+category:"Ojos",
+price:169,
+img:"https://images.unsplash.com/photo-1631214520110-74b7b5b8f0c9?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:28,
+name:"Eyeliner Brown",
+brand:"Sweet Glam",
+category:"Ojos",
+price:159,
+img:"https://images.unsplash.com/photo-1583241800698-e8ab01830a07?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:29,
+name:"Máscara Volume Max",
+brand:"Sweet Glam",
+category:"Ojos",
+price:229,
+img:"https://images.unsplash.com/photo-1631214520110-74b7b5b8f0c9?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:30,
+name:"Paleta Sunset Glow",
+brand:"Sweet Glam",
+category:"Ojos",
+price:389,
+img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=75"
+},
+
+
+/* SKINCARE */
+
+{
+id:31,
+name:"Serum Glow",
+brand:"Sweet Glam",
+category:"Skincare",
+price:279,
+img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:32,
+name:"Hydra Face Cream",
+brand:"Sweet Glam",
+category:"Skincare",
+price:289,
+img:"https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:33,
+name:"Glow Lip Balm",
+brand:"Sweet Glam",
+category:"Skincare",
+price:149,
+img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:34,
+name:"Facial Cleanser",
+brand:"Sweet Glam",
+category:"Skincare",
+price:239,
+img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:35,
+name:"Hydrating Toner",
+brand:"Sweet Glam",
+category:"Skincare",
+price:229,
+img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:36,
+name:"Eye Cream Glow",
+brand:"Sweet Glam",
+category:"Skincare",
+price:269,
+img:"https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:37,
+name:"Moisture Mask",
+brand:"Sweet Glam",
+category:"Skincare",
+price:199,
+img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:38,
+name:"Glow Facial Oil",
+brand:"Sweet Glam",
+category:"Skincare",
+price:259,
+img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:39,
+name:"Refreshing Mist",
+brand:"Sweet Glam",
+category:"Skincare",
+price:189,
+img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=75"
+},
+
+{
+id:40,
+name:"Daily Glow Set",
+brand:"Sweet Glam",
+category:"Skincare",
+price:399,
+img:"https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=600&q=75"
 }
 
 ];
 
 let cart=[];
-
 let currentCategory="Todos";
-
 
 function renderProducts(){
 
@@ -591,23 +894,16 @@ const search=document.getElementById("search").value.toLowerCase();
 const container=document.getElementById("products");
 
 const filtered=products.filter(p=>
-
 (currentCategory==="Todos" || p.category===currentCategory)
-
 &&
-
 p.name.toLowerCase().includes(search)
-
 );
 
 container.innerHTML="";
 
 if(filtered.length===0){
-
 container.innerHTML='<div class="empty">No encontramos productos 😭</div>';
-
 return;
-
 }
 
 filtered.forEach(p=>{
@@ -642,13 +938,9 @@ Agregar al carrito
 
 }
 
-
 function favorite(btn){
-
 btn.innerText=btn.innerText==="♡"?"♥":"♡";
-
 }
-
 
 function addToCart(id){
 
@@ -657,26 +949,18 @@ const product=products.find(p=>p.id===id);
 const existing=cart.find(p=>p.id===id);
 
 if(existing){
-
 existing.qty++;
-
 }else{
-
 cart.push({...product,qty:1});
-
 }
 
 renderCart();
-
 openCart();
-
 }
-
 
 function renderCart(){
 
 const container=document.getElementById("cartItems");
-
 const total=document.getElementById("total");
 
 container.innerHTML="";
@@ -731,7 +1015,6 @@ total.innerText=sum.toLocaleString();
 
 }
 
-
 function changeQty(id,value){
 
 const item=cart.find(p=>p.id===id);
@@ -741,59 +1024,40 @@ if(!item)return;
 item.qty+=value;
 
 if(item.qty<=0){
-
 cart=cart.filter(p=>p.id!==id);
-
 }
 
 renderCart();
-
 }
 
-
 function openCart(){
-
 document.getElementById("cart").classList.add("open");
-
 }
 
 function closeCart(){
-
 document.getElementById("cart").classList.remove("open");
-
 }
-
 
 function checkout(){
 
 if(cart.length===0){
-
 alert("Tu carrito está vacío 🛍️");
-
 return;
-
 }
 
 document.getElementById("checkoutModal").classList.add("show");
 
 }
 
-
 function closeCheckout(){
-
 document.getElementById("checkoutModal").classList.remove("show");
-
 }
-
 
 function finishOrder(){
 
 const name=document.getElementById("name").value;
-
 const address=document.getElementById("address").value;
-
 const city=document.getElementById("city").value;
-
 const email=document.getElementById("email").value;
 
 if(!name || !address || !city || !email){
@@ -813,19 +1077,17 @@ alert(
 cart=[];
 
 renderCart();
-
 closeCheckout();
-
 closeCart();
 
 }
-
 
 function filterCategory(category,button){
 
 currentCategory=category;
 
-document.querySelectorAll(".category").forEach(b=>b.classList.remove("active"));
+document.querySelectorAll(".category")
+.forEach(b=>b.classList.remove("active"));
 
 button.classList.add("active");
 
@@ -833,18 +1095,18 @@ renderProducts();
 
 }
 
-
-document.getElementById("search").addEventListener("input",renderProducts);
-
+document
+.getElementById("search")
+.addEventListener("input",renderProducts);
 
 function scrollProducts(){
 
-document.getElementById("productsTitle").scrollIntoView({
+document.getElementById("productsTitle")
+.scrollIntoView({
 behavior:"smooth"
 });
 
 }
-
 
 renderProducts();
 
@@ -852,4 +1114,5 @@ renderProducts();
 
 </body>
 </html>
- 
+
+
